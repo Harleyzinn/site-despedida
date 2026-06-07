@@ -5,8 +5,7 @@ Site interativo de despedida para Donizete e Keila, feito para GitHub Pages.
 ## Publicação
 
 O repositório contém uma página estática servida a partir de `index.html`.
-O workflow em `.github/workflows/pages.yml` publica o conteúdo no GitHub Pages
-sempre que houver push na branch `main`.
+O GitHub Pages deve publicar a partir da branch `main`, pasta raiz (`/`).
 
 URL esperada após o deploy:
 
