@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Uma despedida interativa e cheia de carinho para Donizete e Keila."
+    />
+    <meta property="og:title" content="Boa viagem, Donizete e Keila" />
+    <meta
+      property="og:description"
+      content="Um site interativo para celebrar os novos caminhos de Donizete e Keila."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/farewell-journey.png" />
+    <title>Boa viagem, Donizete e Keila</title>
+    <link rel="preload" href="assets/farewell-journey.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#topo" aria-label="Voltar ao início">
+        <span class="brand__mark" aria-hidden="true">D</span>
+        <span>Donizete & Keila</span>
+      </a>
+      <nav class="site-nav" aria-label="Seções da homenagem">
+        <a href="#passaporte">Passaporte</a>
+        <a href="#mala">Mala</a>
+        <a href="#recado">Recado</a>
+      </nav>
+    </header>
+
+    <main id="topo">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero__image"
+          src="assets/farewell-journey.png"
+          alt="Ilustração de uma estrada ao pôr do sol, com malas de viagem e luzes acolhedoras."
+        />
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="hero__content">
+          <span class="eyebrow">Uma despedida feita com carinho</span>
+          <h1 id="hero-title">Donizete & Keila</h1>
+          <p class="hero__lead">
+            Que esse novo emprego abra portas lindas, que a nova cidade seja
+            generosa, e que vocês levem daqui a certeza de que são família.
+          </p>
+          <div class="hero__actions">
+            <button class="button button--primary" type="button" data-scroll="#passaporte">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M12 3l2.2 5.4L20 10.6l-5.1 3.1L14.2 20 12 14.6 9.8 20l-.7-6.3L4 10.6l5.8-2.2L12 3z" />
+              </svg>
+              Começar homenagem
+            </button>
+            <button
+              class="icon-button"
+              id="heroConfetti"
+              type="button"
+              aria-label="Soltar confete"
+              data-tooltip="Soltar confete"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 20l5.2-15.6 10.4 10.4L4 20zm8.4-11.8l-2.6 7.7 7.7-2.6-5.1-5.1z" />
+                <path d="M16 5l2-2 1.2 1.2-2 2L16 5zm-1.4 4.5l5.9-1.6.5 1.7-5.9 1.6-.5-1.7zM10.7 3.1l1.7-.5 1.6 5.9-1.7.5-1.6-5.9z" />
+              </svg>
+            </button>
+          </div>
+          <dl class="hero__stats" aria-label="Resumo da despedida">
+            <div>
+              <dt>2</dt>
+              <dd>padrinhos queridos</dd>
+            </div>
+            <div>
+              <dt>1</dt>
+              <dd>novo começo</dd>
+            </div>
+            <div>
+              <dt>∞</dt>
+              <dd>saudade e torcida</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="farewell-strip" aria-label="Mensagem principal">
+        <p>
+          Esta página é um abraço em forma de site: leve, interativa e pronta
+          para guardar um adeus bonito para quem vai longe sem deixar de estar perto.
+        </p>
+      </section>
+
+      <section class="section passport" id="passaporte" aria-labelledby="passport-title">
+        <div class="section__intro">
+          <span class="eyebrow">Passaporte da saudade</span>
+          <h2 id="passport-title">Seis selos para iluminar a partida</h2>
+          <p>
+            Cada selo guarda uma lembrança, uma bênção e uma promessa de que a
+            distância não diminui o afeto.
+          </p>
+        </div>
+
+        <div class="passport__layout">
+          <div class="passport__book" aria-live="polite">
+            <div class="passport__cover">
+              <span>Passaporte afetivo</span>
+              <strong id="passportProgress">0/6</strong>
+            </div>
+            <p id="passportMessage">
+              Donizete e Keila, vocês já têm lugar carimbado no coração de quem
+              fica torcendo daqui.
+            </p>
+          </div>
+
+          <div class="stamp-grid" aria-label="Selos de despedida">
+            <button class="stamp-card" type="button" data-stamp="coragem">
+              <span>Coragem</span>
+              <small>para o novo emprego</small>
+            </button>
+            <button class="stamp-card" type="button" data-stamp="riso">
+              <span>Riso</span>
+              <small>para dias leves</small>
+            </button>
+            <button class="stamp-card" type="button" data-stamp="familia">
+              <span>Família</span>
+              <small>para encurtar distância</small>
+            </button>
+            <button class="stamp-card" type="button" data-stamp="casa">
+              <span>Casa</span>
+              <small>para todo reencontro</small>
+            </button>
+            <button class="stamp-card" type="button" data-stamp="prosperidade">
+              <span>Prosperidade</span>
+              <small>para a nova fase</small>
+            </button>
+            <button class="stamp-card" type="button" data-stamp="saudade">
+              <span>Saudade</span>
+              <small>para lembrar do carinho</small>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section luggage" id="mala" aria-labelledby="luggage-title">
+        <div class="section__intro">
+          <span class="eyebrow">Mala de lembranças</span>
+          <h2 id="luggage-title">Coisas que vão junto com vocês</h2>
+          <p>
+            A mala simbólica só fecha quando carrega o que realmente importa:
+            amor, coragem, gratidão e aquela saudade boa.
+          </p>
+        </div>
+
+        <div class="luggage__layout">
+          <div class="souvenir-list" aria-label="Lembranças para guardar">
+            <button class="souvenir" type="button" draggable="true" data-item="abraço">
+              <span class="souvenir__icon" aria-hidden="true">♥</span>
+              <span>Abraços demorados</span>
+            </button>
+            <button class="souvenir" type="button" draggable="true" data-item="torcida">
+              <span class="souvenir__icon" aria-hidden="true">✦</span>
+              <span>Torcida forte</span>
+            </button>
+            <button class="souvenir" type="button" draggable="true" data-item="historia">
+              <span class="souvenir__icon" aria-hidden="true">✎</span>
+              <span>Histórias de família</span>
+            </button>
+            <button class="souvenir" type="button" draggable="true" data-item="cafe">
+              <span class="souvenir__icon" aria-hidden="true">☕</span>
+              <span>Café de reencontro</span>
+            </button>
+          </div>
+
+          <div class="suitcase" id="suitcase" tabindex="0" role="button" aria-label="Mala de lembranças">
+            <div class="suitcase__handle" aria-hidden="true"></div>
+            <div class="suitcase__body">
+              <span class="suitcase__label">Boa viagem</span>
+              <div class="suitcase__items" id="packedItems" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <aside class="memory-note" aria-live="polite">
+            <strong id="packedCount">0 de 4 lembranças guardadas</strong>
+            <p id="luggageNote">
+              A mala ainda está aberta, pronta para receber os melhores pedaços
+              dessa história.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section message-lab" id="recado" aria-labelledby="message-title">
+        <div class="section__intro">
+          <span class="eyebrow">Recado com assinatura</span>
+          <h2 id="message-title">Um adeus pronto para mandar no grupo</h2>
+          <p>
+            Escolha o tom, coloque seu nome e deixe a página preparar uma
+            mensagem bonita para Donizete e Keila.
+          </p>
+        </div>
+
+        <div class="message-lab__panel">
+          <div class="segmented" role="group" aria-label="Tom da mensagem">
+            <button class="segmented__button is-active" type="button" data-tone="carinho">Carinho</button>
+            <button class="segmented__button" type="button" data-tone="engracado">Leve</button>
+            <button class="segmented__button" type="button" data-tone="emocionado">Emocionado</button>
+          </div>
+
+          <label class="field">
+            <span>Assinatura</span>
+            <input id="senderName" type="text" maxlength="36" placeholder="Seu nome" autocomplete="name" />
+          </label>
+
+          <label class="field">
+            <span>Mensagem</span>
+            <textarea id="messageOutput" rows="8" readonly></textarea>
+          </label>
+
+          <div class="message-lab__actions">
+            <button class="button button--secondary" id="generateMessage" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 4h14v12H8.2L5 19.2V4zm2 2v8.4l.4-.4H17V6H7z" />
+                <path d="M9 8h6v2H9V8zm0 3h4v2H9v-2z" />
+              </svg>
+              Gerar recado
+            </button>
+            <button class="button button--ghost" id="copyMessage" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M8 7h10v12H8V7zm2 2v8h6V9h-6z" />
+                <path d="M6 5h9V3H4v13h2V5z" />
+              </svg>
+              Copiar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section route" aria-labelledby="route-title">
+        <div class="section__intro">
+          <span class="eyebrow">Roteiro do novo capítulo</span>
+          <h2 id="route-title">O caminho fica bonito quando a gente vai com propósito</h2>
+        </div>
+
+        <div class="route__track" aria-label="Etapas simbólicas da viagem">
+          <article class="route-stop">
+            <span>01</span>
+            <h3>Arrumar sonhos</h3>
+            <p>Colocar na mala tudo que trouxe vocês até aqui.</p>
+          </article>
+          <article class="route-stop">
+            <span>02</span>
+            <h3>Abrir portas</h3>
+            <p>Receber esse trabalho melhor como chance de crescer.</p>
+          </article>
+          <article class="route-stop">
+            <span>03</span>
+            <h3>Fazer morada</h3>
+            <p>Transformar a cidade nova em um lugar de paz.</p>
+          </article>
+          <article class="route-stop">
+            <span>04</span>
+            <h3>Voltar sempre</h3>
+            <p>Porque padrinho e madrinha bons viram endereço no coração.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="finale" aria-labelledby="finale-title">
+        <div class="finale__content">
+          <span class="eyebrow">Brinde final</span>
+          <h2 id="finale-title">Até logo, com todo o amor do mundo</h2>
+          <p>
+            Donizete e Keila, que essa ida seja começo de prosperidade,
+            alegria e novas histórias. A cidade muda, o carinho fica.
+          </p>
+          <button class="button button--primary" id="finalReveal" type="button">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 6h18v12H3V6zm2 2v.6l7 4.4 7-4.4V8H5zm14 8v-5.1l-7 4.4-7-4.4V16h14z" />
+            </svg>
+            Abrir mensagem final
+          </button>
+        </div>
+        <article class="final-letter" id="finalLetter" hidden>
+          <p>
+            Queridos padrinho Donizete e madrinha Keila, obrigado por cada
+            cuidado, cada presença e cada lembrança que fica. Que o novo emprego
+            recompense a coragem de vocês, e que a nova cidade descubra logo a
+            sorte que está recebendo.
+          </p>
+          <strong>Vocês vão embora da cidade, mas não vão embora da nossa vida.</strong>
+        </article>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
